@@ -7,7 +7,6 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js)](https://nodejs.org/)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python)](https://www.python.org/)
 [![React Native](https://img.shields.io/badge/React%20Native-Expo-000020?logo=expo)](https://expo.dev/)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 ---
 
@@ -25,7 +24,6 @@
 - [Project Structure](#project-structure)
 - [Development Workflow](#development-workflow)
 - [Continuous Deployment](#continuous-deployment)
-- [License](#license)
 
 ---
 
@@ -441,7 +439,3 @@ Production secrets (Firebase service account, AWS credentials, Spoonacular API k
 - **Releases** — Tagged on `main` at the end of each sprint (e.g., `v1.0.0`, `v1.1.0`)
 
 ---
-
-## License
-
-This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for the full text.
